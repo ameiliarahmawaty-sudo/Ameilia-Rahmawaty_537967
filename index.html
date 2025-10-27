@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- Elemen utama yang membungkus seluruh halaman HTML -->
+     <!-- Atribut lang="id" menunjukkan bahasa halaman (engllish) -->
+<head>
+    <!-- Bagian "kepala" halaman, berisi metadata dan pengaturan -->
+    <meta charset="UTF-8">
+    <!-- Menentukan encoding karakter agar teks tampil dengan benar (UTF-8 mendukung semua karakter) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- Agar tampilan responsif di perangkat mobile -->
+    <title>Data Statistik Kabupaten Gunung Kidul</title>
+    <!-- Judul yang muncul di tab browser -->
+    <center>
+    <style>
+        body {
+            margin: center;
+            font-family: Times;
+            background-color: lightyellow;
+        }
+
+        .header {
+            background-color: pink;
+            color: black;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        .header span {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        table.layout {
+            width: 85%;
+            height: auto;
+        }
+
+        td.sidebar {
+            background-color: lightblue;
+            width: 130px;
+            vertical-align: top;
+            padding: 10px;
+        }
+
+        td.content {
+            padding: 20px;
+            background-color: white;
+        }
+        .sidebar a {
+            display: block;
+            color: blue;
+            text-decoration: underline;
+            margin-bottom: 2px;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        table.data {
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table.data, th, td {
+            border: 1px solid black;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 5px;
+            text-align: center;
+        }
+
+        .footer {
+            background-color: pink;
+            color: black;
+            text-align: center;
+            padding: 15px 0;
+        }
+    </style>
+    <!-- Mengatur tampilan setiap bagian -->
+</head>
+<body>
+<!-- Bagian "tubuh" halaman yang berisi konten yang tampil di layar -->
+    <table class="layout">
+        <!-- Membuat layout dengan tabel -->
+        <tr>
+            <center>
+            <td colspan="2" class="header">
+                <!-- Membuat isi header yang berisi judul dan logo -->
+                <img src="Logo_Kabupaten_GunungKidul-removebg-preview.png" width="85" height="97" align="center">
+                SISTEM INFORMASI STATISTIK<br>
+                <span>Kabupaten Gunung Kidul</span>
+            </td>
+        </tr>
+
+        <tr>
+            <!-- Membuat isi konten layout, di bawah header -->
+            <td class="sidebar">
+                <!-- Mmebuat isi sidebar -->
+                <h2 style="text-align: left;font-weight: bold;margin-bottom: 5px">Penduduk</h2>
+                <a href="#">Geografi dan Iklim</a>
+                <a href="#">Pemerintahan</a>
+                <a href="#">Sosial</a>
+                <a href="#">Pertanian</a>
+                <a href="#">Pariwisataan dan keuangan</a>
+            </td>
+
+            <!-- Membuat isi konten utama -->
+            <td class="content">
+                <!-- Membuat deskripsi paragraf -->
+                <p class="deskripsi-paragraf">
+                    Kabupaten Gunungkidul merupakan kabupaten terluas di Provinsi Daerah Istimewa Yogyakarta (DIY), mencakup sekitar 46% dari total luas wilayah provinsi. Wilayah ini didominasi oleh topografi perbukitan karst (kapur) yang unik, 
+                    yang kini menjadi daya tarik utama pariwisata, dari pantai hingga gua. Dengan total penduduk lebih dari 750.000 jiwa, persebaran penduduk di Gunungkidul cenderung tidak merata. 
+                    Kepadatan tertinggi terkonsentrasi di Kapanewon Wonosari sebagai pusat pemerintahan dan ekonomi, sementara wilayah lainnya memiliki kepadatan yang lebih rendah. 
+                    Tabel di bawah ini menyajikan rincian data per kapanewon.
+                </p>
+                <!-- Judul tabel -->
+                <h2>Data Statistik Penduduk</h2>
+                <center>
+                    <!-- Membuat tabel data statistik penduduk -->
+                <table class="data">
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Kecamatan</th>
+                        <th>Luas Wilayah (km²)</th>
+                        <th>Jumlah Penduduk</th>
+                        <th>Kepadatan Penduduk per km²</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Wonosari</td>
+                        <td>75.51</td>
+                        <td>88,780</td>
+                        <td>1,176</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Playen</td>
+                        <td>105.26</td>
+                        <td>61,550</td>
+                        <td>585</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Patuk</td>
+                        <td>72.04</td>
+                        <td>34,720</td>
+                        <td>482</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Paliyan</td>
+                        <td>58.07</td>
+                        <td>32,470</td>
+                        <td>559</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Panggang</td>
+                        <td>99.80</td>
+                        <td>29,340</td>
+                        <td>294</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Purwosari</td>
+                        <td>71.76</td>
+                        <td>20,890</td>
+                        <td>291</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Saptosari</td>
+                        <td>87.83</td>
+                        <td>38,930</td>
+                        <td>443</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Tepus</td>
+                        <td>104.91</td>
+                        <td>35,770</td>
+                        <td>341</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Tanjungsari</td>
+                        <td>71.63</td>
+                        <td>28,570</td>
+                        <td>399</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Rongkop</td>
+                        <td>83.46</td>
+                        <td>28,920</td>
+                        <td>347</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Girisubo</td>
+                        <td>94.57</td>
+                        <td>24,850</td>
+                        <td>263</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Semanu</td>
+                        <td>108.39</td>
+                        <td>59,100</td>
+                        <td>545</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Ponjong</td>
+                        <td>104.49</td>
+                        <td>55,230</td>
+                        <td>529</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Karangmojo</td>
+                        <td>80.12</td>
+                        <td>56,380</td>
+                        <td>704</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Nglipar</td>
+                        <td>73.87</td>
+                        <td>33,240</td>
+                        <td>450</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Ngawen</td>
+                        <td>46.59</td>
+                        <td>34,300</td>
+                        <td>736</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Semin</td>
+                        <td>78.87</td>
+                        <td>56,260</td>
+                        <td>713</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Gedangsari</td>
+                        <td>68.14</td>
+                        <td>38,890</td>
+                        <td>571</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+        <td colspan="2" class="footer">
+            <!-- Bagian bawah halaman (biasanya berisi hak cipta, kontak, atau tautan tambahan) -->
+            <p>Sumber Data: Badan Pusat Statistik (BPS) Kabupaten Gunungkidul 2024</p>
+            <p>&copy; 2025 Sistem Informasi Statistik Kabupaten Gunung Kidul</p>
+        </td>
+        </tr>
+    </table>
+
+</body>
+</html>
